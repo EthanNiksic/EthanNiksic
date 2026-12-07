@@ -47,9 +47,3 @@ Audits Microsoft 365 licenses, mobile lines and managed devices to find unused s
 
 **A.A.S. Web & Application Development** — 2025
 Ranken Technical College
-
-**B.S. Computer Science**  
-Maryville University
-
-**A.A.S. Web & Application Development** — 2025  
-Ranken Technical College
