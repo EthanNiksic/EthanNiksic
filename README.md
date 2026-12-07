@@ -1,5 +1,4 @@
 # Ethan Niksic
-# Ethan Niksic
 
 ### IT Systems & Automation → Cloud / DevOps
 
